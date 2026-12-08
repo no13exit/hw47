@@ -20,16 +20,16 @@ Replace the single draft string with a collection state object containing `draft
 - `handleDraftChange(text: string)`: update only the selected draft's text immutably with `map`.
 - `handleTitleChange(title: string)`: update only the selected draft's title immutably.
 - Clear draft: clear only the selected draft's text.
-- `handleDeleteDraft(id)`: remove the draft with this ID from its list-item Delete button. Keep the current selection when deleting another draft. When deleting the selected draft, select the next item at its previous index, otherwise the preceding item, otherwise null. Deletion is immediate and persisted; it removes the entire draft including its title.
+- `handleDeleteDraft(id)`: remove the draft with this ID from its list-item × button. Keep the current selection when deleting another draft. When deleting the selected draft, select the next item at its previous index, otherwise the preceding item, otherwise null. Deletion is immediate and persisted; it removes the entire draft including its title.
 
 ## Components
-- `src/components/DraftList.tsx`: render draft titles, indicate selection, provide selection and New draft actions. Proposed props: drafts, selectedDraftId, onSelect, onCreate, onDelete. Render separate selection and Delete buttons for each draft.
+- `src/components/DraftList.tsx`: render draft titles, indicate selection, provide selection and New draft actions. Props: drafts, selectedDraftId, onSelect, onCreate, onDelete. Render separate selection and accessible × delete buttons for each draft.
 - `src/components/DraftEditor.tsx`: extend existing controlled editor with a title input and title-change callback; retain text input, counter and clear action.
 - `src/components/DraftPreview.tsx`: receive selected draft text only and render it as Markdown. Retain the Show / Hide preview button.
-- `src/App.css`: adapt layout for draft list and editor.
+- `src/App.css`: display the draft list in a right column from 900px, and above the editor on narrower screens.
 
 ## Markdown preview
-- Use a React-compatible Markdown rendering library to render the selected draft's text.
+- Use react-markdown with skipHtml to render the selected draft's text.
 - Support headings, bold, italic, lists, links, blockquotes and code blocks.
 - Keep raw HTML rendering disabled. Formatting toolbars, keyboard shortcuts, tables, task lists and syntax highlighting are out of scope.
 - Continue editing and storing the original Markdown string. The character counter counts source characters, including Markdown syntax.
@@ -51,8 +51,8 @@ Refactor `src/utils/draftStorage.ts` to load and save a single JSON object conta
 - User verifies editing and clearing while the preview is visible immediately updates the preview.
 - User verifies the original Markdown source survives reload and the character count includes formatting symbols.
 
-## Remaining work
-- None for the current multiple-draft and deletion step.
-- Markdown remains a separate implementation step.
+## Completion status
 
-Status: agreed baseline for V2. Do not implement V2 until V1 is complete and verified. Resolve remaining open decisions before implementing the affected features.
+V2 implementation is complete on feature/v2-multiple-drafts: multiple drafts, persistence and V1 migration, per-item deletion, Markdown preview and responsive layout. README documents the current behavior and limitations.
+
+Build, lint, formatting, storage-stub checks and Markdown server-render checks passed. The user confirmed Markdown preview works. Final user verification of multi-draft scenarios and the latest responsive layout remains pending in PLAN.md. Commit, push and merge actions require user approval.

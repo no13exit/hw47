@@ -121,5 +121,10 @@ Verification: build, lint and formatting passed. Server-render checks passed for
 - [x] Add compact accessible delete buttons and a right draft column at viewport widths of 900px and above.
 Layout verification: build, lint and formatting passed. User checks pending for wide/narrow layouts, long titles, and per-item deletion.
 - [ ] Review responsive layout and user verification results.
-- [ ] Update README for V2 behavior, migration and deletion.
-- [ ] Run build, lint and formatting checks.
+- [x] Update README for V2 behavior, migration and deletion.
+- [x] Run build, lint and formatting checks.
+
+
+V2 implementation and documentation are complete. Outstanding user verification checkboxes above remain pending explicit results. Final documentation commit, push and any merge remain subject to user approval.
+
+Commit: `docs: document V2 features and verification status`
