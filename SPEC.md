@@ -19,7 +19,7 @@ Define `DraftEditorProps`: `value: string`, `onChange: (value: string) => void`,
 Render a controlled textarea, derive character count from `value.length`, and call the provided callbacks. No separate draft state or storage access.
 
 ## DraftPreview
-Receive the current draft through props, display it, preserve line breaks. Preview visibility is still to be specified.
+Receive the current draft through typed props, display it as plain text and preserve line breaks. App owns boolean preview visibility, initially false, toggled by a Show / Hide preview button. Visibility is not persisted and is not an autosave dependency.
 
 ## draftStorage
 - Use the key `message-draft`.
@@ -31,4 +31,4 @@ Receive the current draft through props, display it, preserve line breaks. Previ
 User input → editor callback → App state → render and persistence effect. Clear follows the same path. Preview receives the same draft.
 
 ## Status
-Architecture discussion in progress. Do not implement until the specification is approved.
+V1 is implemented and user-tested. Build, lint and formatting checks pass. Final documentation commit and repository delivery remain subject to user approval. V2 implementation is deferred to a separate branch after V1 completion.

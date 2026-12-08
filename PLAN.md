@@ -69,29 +69,31 @@ Commit: `feat: add toggleable message preview`
 ## Step 7 — Minimal styling
 - [x] Create a simple centered layout.
 - [x] Style the textarea, buttons, character counter and preview.
-- [ ] Verify readability on desktop and mobile.
+- [x] Verify readability on desktop and mobile.
 
-Verification: build, lint and formatting checks passed. User visual verification pending: desktop and narrow mobile layout, keyboard focus, and long multiline preview text without horizontal overflow.
+Verification: build, lint and formatting checks passed. User confirmed testing and committing the responsive styling successfully.
 
 Commit: `style: add minimal responsive layout`
 
 ## Step 8 — Final verification and documentation
-- [ ] Verify all assignment requirements.
-- [ ] Run production build and lint.
-- [ ] Document installation and startup commands.
-- [ ] Answer the five mandatory README questions in your own words:
+- [x] Verify all assignment requirements.
+- [x] Run production build and lint.
+- [x] Document installation and startup commands.
+- [x] Answer the five mandatory README questions in your own words:
   1. Why would draft text disappear on reload if stored only in useState?
   2. What does useEffect do in this application?
   3. Why must draft text be an effect dependency?
   4. Why should the saved draft be read when initializing state?
   5. Is the draft available on another computer, and why?
-- [ ] Explain whether preview visibility belongs in the autosave effect dependencies.
-- [ ] Document actual manual test results (typing, character count, reload, editing, clearing and reload).
-- [ ] Review repository contents.
+- [x] Explain whether preview visibility belongs in the autosave effect dependencies.
+- [x] Document actual manual test results (typing, character count, reload, editing, clearing and reload).
+- [x] Review repository contents.
+
+Verification: reviewed the original assignment and repository contents; mandatory features and optional preview are implemented. Build, lint and formatting checks passed. README records user-reported browser results. Git history reviewed; final documentation commit, push and submission remain pending.
 
 Commit: `docs: complete HW47 documentation and verification`
 
 ## Final delivery
-- [ ] Review Git history.
+- [x] Review Git history.
 - [ ] Push approved commits to GitHub.
 - [ ] Submit the repository link.
