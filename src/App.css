@@ -5,3 +5,8 @@
 h1 {
   margin-top: 0;
 }
+
+.draft-preview {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

@@ -2,10 +2,12 @@
 
 import { useEffect, useState } from 'react'
 import DraftEditor from './components/DraftEditor'
+import DraftPreview from './components/DraftPreview'
 import { loadDraft, saveDraft } from './utils/draftStorage'
 
 function App() {
   const [draft, setDraft] = useState<string>(loadDraft)
+  const [isPreviewVisible, setIsPreviewVisible] = useState<boolean>(false)
 
   useEffect(() => {
     saveDraft(draft)
@@ -27,6 +29,14 @@ function App() {
         onChange={handleDraftChange}
         onClear={handleClearDraft}
       />
+      <button
+        type="button"
+        aria-expanded={isPreviewVisible}
+        onClick={() => setIsPreviewVisible((visible) => !visible)}
+      >
+        {isPreviewVisible ? 'Hide preview' : 'Show preview'}
+      </button>
+      {isPreviewVisible && <DraftPreview value={draft} />}
     </main>
   )
 }

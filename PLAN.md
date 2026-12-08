@@ -49,18 +49,20 @@ Commit: `feat: add character counter and clear action`
 - [x] Implement loadDraft and saveDraft functions for a single string, without unnecessary JSON serialization.
 - [x] Initialize React state from localStorage using lazy initialization; use an empty string when no draft exists.
 - [x] Use useEffect to save changes to the draft, with draft as its dependency.
-- [ ] Verify persistence after page reload and subsequent editing.
-- [ ] Verify that cleared drafts remain empty after reload.
+- [x] Verify persistence after page reload and subsequent editing.
+- [x] Verify that cleared drafts remain empty after reload.
 
-Verification: build, lint and formatting checks passed. Browser persistence checks are pending user verification: type and reload, edit and reload again, then clear and reload.
+Verification: build, lint and formatting checks passed. User confirmed persistence tests passed: type and reload, edit and reload again, then clear and reload.
 
 Commit: `feat: persist message draft using localStorage`
 
 ## Step 6 — Optional message preview
-- [ ] Add boolean state for preview visibility.
-- [ ] Add a Show / Hide preview button.
-- [ ] Conditionally render the current message and preserve line breaks.
-- [ ] Ensure preview visibility is not a dependency of the autosave effect.
+- [x] Add boolean state for preview visibility.
+- [x] Add a Show / Hide preview button.
+- [x] Conditionally render the current message and preserve line breaks.
+- [x] Ensure preview visibility is not a dependency of the autosave effect.
+
+Verification: build, lint and formatting checks passed. User browser verification pending: show/hide the preview, check multiline text and live edits, clear while visible, and reload to confirm the draft persists while preview starts hidden.
 
 Commit: `feat: add toggleable message preview`
 
