@@ -1,10 +1,15 @@
 ﻿import './App.css'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import DraftEditor from './components/DraftEditor'
+import { loadDraft, saveDraft } from './utils/draftStorage'
 
 function App() {
-  const [draft, setDraft] = useState<string>('')
+  const [draft, setDraft] = useState<string>(loadDraft)
+
+  useEffect(() => {
+    saveDraft(draft)
+  }, [draft])
 
   function handleDraftChange(value: string): void {
     setDraft(value)

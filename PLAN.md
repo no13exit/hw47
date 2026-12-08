@@ -38,19 +38,21 @@ Commit: `feat: implement controlled draft editor`
 ## Step 4 — Character counter and clear action
 - [x] Display the current number of characters derived from draft.length.
 - [x] Add the Clear draft button and pass its handler through props.
-- [ ] Verify typing and clearing.
+- [x] Verify typing and clearing.
 
-Verification: build, lint and formatting checks passed. User browser verification pending: type text and check the count, then clear and confirm the text is empty and the count is zero.
+Verification: build, lint and formatting checks passed. User tested and reviewed the character counter and clear action successfully.
 
 Commit: `feat: add character counter and clear action`
 
 ## Step 5 — Draft persistence
-- [ ] Define a dedicated localStorage key: message-draft.
-- [ ] Implement loadDraft and saveDraft functions for a single string, without unnecessary JSON serialization.
-- [ ] Initialize React state from localStorage using lazy initialization; use an empty string when no draft exists.
-- [ ] Use useEffect to save changes to the draft, with draft as its dependency.
+- [x] Define a dedicated localStorage key: message-draft.
+- [x] Implement loadDraft and saveDraft functions for a single string, without unnecessary JSON serialization.
+- [x] Initialize React state from localStorage using lazy initialization; use an empty string when no draft exists.
+- [x] Use useEffect to save changes to the draft, with draft as its dependency.
 - [ ] Verify persistence after page reload and subsequent editing.
 - [ ] Verify that cleared drafts remain empty after reload.
+
+Verification: build, lint and formatting checks passed. Browser persistence checks are pending user verification: type and reload, edit and reload again, then clear and reload.
 
 Commit: `feat: persist message draft using localStorage`
 
