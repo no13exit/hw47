@@ -14,7 +14,7 @@ function DraftEditor({ value, onChange, onClear }: DraftEditorProps) {
         value={value}
         onChange={(event) => onChange(event.target.value)}
       />
-      <p>Characters: {value.length}</p>
+      <p className="character-count">Characters: {value.length}</p>
       <button type="button" onClick={onClear}>
         Clear draft
       </button>

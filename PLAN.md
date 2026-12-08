@@ -62,14 +62,16 @@ Commit: `feat: persist message draft using localStorage`
 - [x] Conditionally render the current message and preserve line breaks.
 - [x] Ensure preview visibility is not a dependency of the autosave effect.
 
-Verification: build, lint and formatting checks passed. User browser verification pending: show/hide the preview, check multiline text and live edits, clear while visible, and reload to confirm the draft persists while preview starts hidden.
+Verification: build, lint and formatting checks passed. User confirmed testing and committing the current preview implementation successfully.
 
 Commit: `feat: add toggleable message preview`
 
 ## Step 7 — Minimal styling
-- [ ] Create a simple centered layout.
-- [ ] Style the textarea, buttons, character counter and preview.
+- [x] Create a simple centered layout.
+- [x] Style the textarea, buttons, character counter and preview.
 - [ ] Verify readability on desktop and mobile.
+
+Verification: build, lint and formatting checks passed. User visual verification pending: desktop and narrow mobile layout, keyboard focus, and long multiline preview text without horizontal overflow.
 
 Commit: `style: add minimal responsive layout`
 

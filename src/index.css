@@ -2,7 +2,16 @@
   font-family: Arial, sans-serif;
   line-height: 1.5;
   color: #222;
-  background-color: #fff;
+  background-color: #f4f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+textarea {
+  font: inherit;
 }
 
 body {
