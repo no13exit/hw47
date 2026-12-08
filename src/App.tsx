@@ -10,10 +10,18 @@ function App() {
     setDraft(value)
   }
 
+  function handleClearDraft(): void {
+    setDraft('')
+  }
+
   return (
     <main>
       <h1>Message Draft</h1>
-      <DraftEditor value={draft} onChange={handleDraftChange} />
+      <DraftEditor
+        value={draft}
+        onChange={handleDraftChange}
+        onClear={handleClearDraft}
+      />
     </main>
   )
 }
