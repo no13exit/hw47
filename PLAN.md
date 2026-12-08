@@ -2,19 +2,25 @@
 
 Assignment: https://github.com/FullStack66-webinars/devices-control/blob/feature/add-localStorage/src/docs/HW_TASK_47.md
 
+Verification ownership: the agent runs build, lint and formatting checks. The user performs all browser checks and reports results; related checkboxes remain pending until confirmed by the user.
+
 ## Step 1 — Project initialization
-- [ ] Scaffold Vite React + TypeScript in the existing repository root using `npm create vite@latest . -- --template react-ts`.
-- [ ] Keep existing files; never select the option to remove them. If necessary, scaffold in a temporary directory and copy generated files without overwriting instructions.
-- [ ] Install dependencies and verify .gitignore.
-- [ ] Verify the development server and production build.
+- [x] Scaffold Vite React + TypeScript in the existing repository root using `npm create vite@latest . -- --template react-ts`.
+- [x] Keep existing files; never select the option to remove them. If necessary, scaffold in a temporary directory and copy generated files without overwriting instructions.
+- [x] Install dependencies and verify .gitignore.
+- [x] Verify the development server and production build.
+
+Verification: production build, ESLint and Prettier checks passed. Development server started successfully; HTTP requests for the HTML and App module returned 200. No manual browser test performed. Added Prettier as requested and used TypeScript 6 for typescript-eslint compatibility. Existing documentation was preserved and excluded from automatic formatting.
 
 Commit: `chore: initialize React TypeScript project`
 
 ## Step 2 — Clean Vite template
-- [ ] Remove unused template assets and components.
-- [ ] Simplify App.tsx and default CSS.
-- [ ] Add the Message Draft heading.
+- [x] Remove unused template assets and components.
+- [x] Simplify App.tsx and default CSS.
+- [x] Add the Message Draft heading.
 - [ ] Verify rendering.
+
+Build, lint and formatting checks passed. Development server started and served the placeholder module successfully (HTTP 200). Visual rendering verification is pending user confirmation. Per user approval, Steps 1 and 2 will be combined in the first commit; no commit has been created.
 
 Commit: `chore: clean default Vite template`
 

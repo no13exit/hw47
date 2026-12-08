@@ -1,0 +1,9 @@
+node_modules
+dist
+package-lock.json
+.idea
+AGENTS.md
+PLAN.md
+SPEC.md
+SPEC_V2.md
+README.md

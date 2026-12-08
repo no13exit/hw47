@@ -41,7 +41,10 @@ Build a simple React + TypeScript message editor with automatic draft persistenc
 
 - Run npm run build after implementation steps.
 - Run npm run lint if available.
-- Do not claim manual browser tests passed unless actually performed.
+- Run npm run format:check if available.
+- The user performs all browser checks. Do not open or automate a browser for verification.
+- Provide a short manual checklist for the user when browser verification is needed, including rendering, interactions, responsive layout and localStorage persistence.
+- Leave browser verification checkboxes pending until the user reports the results. Record those results as user-verified; do not claim to have performed them.
 - Report failures and pending verification explicitly.
 
 ## Definition of done
