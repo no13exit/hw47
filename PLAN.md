@@ -1,0 +1,81 @@
+# Implementation Plan — HW47
+
+Assignment: https://github.com/FullStack66-webinars/devices-control/blob/feature/add-localStorage/src/docs/HW_TASK_47.md
+
+## Step 1 — Project initialization
+- [ ] Scaffold Vite React + TypeScript in the existing repository root using `npm create vite@latest . -- --template react-ts`.
+- [ ] Keep existing files; never select the option to remove them. If necessary, scaffold in a temporary directory and copy generated files without overwriting instructions.
+- [ ] Install dependencies and verify .gitignore.
+- [ ] Verify the development server and production build.
+
+Commit: `chore: initialize React TypeScript project`
+
+## Step 2 — Clean Vite template
+- [ ] Remove unused template assets and components.
+- [ ] Simplify App.tsx and default CSS.
+- [ ] Add the Message Draft heading.
+- [ ] Verify rendering.
+
+Commit: `chore: clean default Vite template`
+
+## Step 3 — Implement controlled draft editor
+- [ ] Introduce string state in App.tsx.
+- [ ] Create components/DraftEditor.tsx.
+- [ ] Define DraftEditorProps.
+- [ ] Pass draft text and change handler through props.
+- [ ] Implement a controlled textarea.
+
+Commit: `feat: implement controlled draft editor`
+
+## Step 4 — Character counter and clear action
+- [ ] Display the current number of characters derived from draft.length.
+- [ ] Add the Clear draft button and pass its handler through props.
+- [ ] Verify typing and clearing.
+
+Commit: `feat: add character counter and clear action`
+
+## Step 5 — Draft persistence
+- [ ] Define a dedicated localStorage key: message-draft.
+- [ ] Implement loadDraft and saveDraft functions for a single string, without unnecessary JSON serialization.
+- [ ] Initialize React state from localStorage using lazy initialization; use an empty string when no draft exists.
+- [ ] Use useEffect to save changes to the draft, with draft as its dependency.
+- [ ] Verify persistence after page reload and subsequent editing.
+- [ ] Verify that cleared drafts remain empty after reload.
+
+Commit: `feat: persist message draft using localStorage`
+
+## Step 6 — Optional message preview
+- [ ] Add boolean state for preview visibility.
+- [ ] Add a Show / Hide preview button.
+- [ ] Conditionally render the current message and preserve line breaks.
+- [ ] Ensure preview visibility is not a dependency of the autosave effect.
+
+Commit: `feat: add toggleable message preview`
+
+## Step 7 — Minimal styling
+- [ ] Create a simple centered layout.
+- [ ] Style the textarea, buttons, character counter and preview.
+- [ ] Verify readability on desktop and mobile.
+
+Commit: `style: add minimal responsive layout`
+
+## Step 8 — Final verification and documentation
+- [ ] Verify all assignment requirements.
+- [ ] Run production build and lint.
+- [ ] Document installation and startup commands.
+- [ ] Answer the five mandatory README questions in your own words:
+  1. Why would draft text disappear on reload if stored only in useState?
+  2. What does useEffect do in this application?
+  3. Why must draft text be an effect dependency?
+  4. Why should the saved draft be read when initializing state?
+  5. Is the draft available on another computer, and why?
+- [ ] Explain whether preview visibility belongs in the autosave effect dependencies.
+- [ ] Document actual manual test results (typing, character count, reload, editing, clearing and reload).
+- [ ] Review repository contents.
+
+Commit: `docs: complete HW47 documentation and verification`
+
+## Final delivery
+- [ ] Review Git history.
+- [ ] Push approved commits to GitHub.
+- [ ] Submit the repository link.
