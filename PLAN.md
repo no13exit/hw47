@@ -18,18 +18,20 @@ Commit: `chore: initialize React TypeScript project`
 - [x] Remove unused template assets and components.
 - [x] Simplify App.tsx and default CSS.
 - [x] Add the Message Draft heading.
-- [ ] Verify rendering.
+- [x] Verify rendering.
 
-Build, lint and formatting checks passed. Development server started and served the placeholder module successfully (HTTP 200). Visual rendering verification is pending user confirmation. Per user approval, Steps 1 and 2 will be combined in the first commit; no commit has been created.
+Build, lint and formatting checks passed. Development server started and served the placeholder module successfully (HTTP 200). User confirmed testing and committing Steps 1 and 2 together.
 
 Commit: `chore: clean default Vite template`
 
 ## Step 3 — Implement controlled draft editor
-- [ ] Introduce string state in App.tsx.
-- [ ] Create components/DraftEditor.tsx.
-- [ ] Define DraftEditorProps.
-- [ ] Pass draft text and change handler through props.
-- [ ] Implement a controlled textarea.
+- [x] Introduce string state in App.tsx.
+- [x] Create components/DraftEditor.tsx.
+- [x] Define DraftEditorProps.
+- [x] Pass draft text and change handler through props.
+- [x] Implement a controlled textarea.
+
+Verification: build, lint and formatting checks passed. User browser check pending: type, edit and delete text, including multiple lines. Reload resets the text at this step; persistence is planned for Step 5.
 
 Commit: `feat: implement controlled draft editor`
 
