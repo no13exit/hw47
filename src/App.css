@@ -71,3 +71,54 @@ main > button {
     width: 100%;
   }
 }
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  font: inherit;
+  border: 1px solid #697586;
+  border-radius: 6px;
+}
+input:focus-visible {
+  outline: 3px solid #2457a7;
+  outline-offset: 3px;
+}
+.draft-list {
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.draft-list li {
+  display: flex;
+  gap: 4px;
+  max-width: 100%;
+}
+.draft-list button {
+  min-width: 0;
+  width: auto;
+  overflow-wrap: anywhere;
+}
+.draft-list .delete-draft {
+  flex-shrink: 0;
+}
+.draft-list button[aria-pressed='true'] {
+  background: #142c50;
+  text-decoration: underline;
+  border: 3px solid #6688bb;
+}
+.draft-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+.delete-draft {
+  background: #a12525;
+  border-color: #a12525;
+}
+.delete-draft:hover {
+  background: #781b1b;
+}

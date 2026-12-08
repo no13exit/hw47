@@ -1,4 +1,4 @@
-# Implementation Plan — HW47
+﻿# Implementation Plan — HW47
 
 Assignment: https://github.com/FullStack66-webinars/devices-control/blob/feature/add-localStorage/src/docs/HW_TASK_47.md
 
@@ -97,3 +97,25 @@ Commit: `docs: complete HW47 documentation and verification`
 - [x] Review Git history.
 - [ ] Push approved commits to GitHub.
 - [ ] Submit the repository link.
+
+## V2 — Step 1: Multiple drafts, persistence and deletion
+- [x] Add typed draft collection state and derive the selected draft.
+- [x] Add creation, selection, title editing and text editing.
+- [x] Persist collection and selection under message-drafts-v2.
+- [x] Import V1 only when V2 storage is absent, preserving the original key.
+- [x] Add per-item Delete buttons; preserve selection when deleting another draft, otherwise select next/previous or show empty state.
+- [x] Provide basic list, title input and action styles.
+- [ ] User verification: create, rename, switch, clear, delete and reload drafts; confirm migration and selection.
+
+Verification: build, lint and formatting checks passed. Node checks with an in-memory storage stub passed for empty startup, V1 migration, round trip, legacy preservation, selection restoration/fallback, and empty V2 preventing re-import. Browser checks remain with the user.
+
+Commit: `feat: manage multiple saved drafts with deletion`
+
+## V2 — Step 2: Markdown preview
+- [ ] Add basic Markdown rendering and native CSS as specified in SPEC_V2.md.
+- [ ] Verify formatting, selected draft preview and persistence of source text.
+
+## V2 — Step 3: Final styling and documentation
+- [ ] Review responsive layout and user verification results.
+- [ ] Update README for V2 behavior, migration and deletion.
+- [ ] Run build, lint and formatting checks.

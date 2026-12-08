@@ -1,12 +1,26 @@
 type DraftEditorProps = {
+  title: string
+  onTitleChange: (title: string) => void
   value: string
   onChange: (value: string) => void
   onClear: () => void
 }
 
-function DraftEditor({ value, onChange, onClear }: DraftEditorProps) {
+function DraftEditor({
+  title,
+  onTitleChange,
+  value,
+  onChange,
+  onClear,
+}: DraftEditorProps) {
   return (
     <div>
+      <label htmlFor="draft-title">Title</label>
+      <input
+        id="draft-title"
+        value={title}
+        onChange={(event) => onTitleChange(event.target.value)}
+      />
       <label htmlFor="draft">Message</label>
       <textarea
         id="draft"
