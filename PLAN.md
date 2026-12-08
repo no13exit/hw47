@@ -112,10 +112,14 @@ Verification: build, lint and formatting checks passed. Node checks with an in-m
 Commit: `feat: manage multiple saved drafts with deletion`
 
 ## V2 — Step 2: Markdown preview
-- [ ] Add basic Markdown rendering and native CSS as specified in SPEC_V2.md.
+- [x] Add basic Markdown rendering and native CSS as specified in SPEC_V2.md.
+
+Verification: build, lint and formatting passed. Server-render checks passed for headings, emphasis, lists, links, quotes, code blocks, omitted raw HTML and empty input. User confirmed the Markdown preview works.
 - [ ] Verify formatting, selected draft preview and persistence of source text.
 
 ## V2 — Step 3: Final styling and documentation
+- [x] Add compact accessible delete buttons and a right draft column at viewport widths of 900px and above.
+Layout verification: build, lint and formatting passed. User checks pending for wide/narrow layouts, long titles, and per-item deletion.
 - [ ] Review responsive layout and user verification results.
 - [ ] Update README for V2 behavior, migration and deletion.
 - [ ] Run build, lint and formatting checks.

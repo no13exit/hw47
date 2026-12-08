@@ -1,3 +1,5 @@
+import Markdown from 'react-markdown'
+
 type DraftPreviewProps = {
   value: string
 }
@@ -6,7 +8,9 @@ function DraftPreview({ value }: DraftPreviewProps) {
   return (
     <section>
       <h2>Preview</h2>
-      <p className="draft-preview">{value}</p>
+      <div className="draft-preview">
+        <Markdown skipHtml>{value}</Markdown>
+      </div>
     </section>
   )
 }

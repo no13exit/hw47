@@ -79,29 +79,31 @@ function App() {
         onCreate={handleCreateDraft}
         onDelete={handleDeleteDraft}
       />
-      {selectedDraft ? (
-        <>
-          <DraftEditor
-            title={selectedDraft.title}
-            value={selectedDraft.text}
-            onTitleChange={handleTitleChange}
-            onChange={handleDraftChange}
-            onClear={() => handleDraftChange('')}
-          />
-          <div className="draft-actions">
-            <button
-              type="button"
-              aria-expanded={isPreviewVisible}
-              onClick={() => setIsPreviewVisible((visible) => !visible)}
-            >
-              {isPreviewVisible ? 'Hide preview' : 'Show preview'}
-            </button>
-          </div>
-          {isPreviewVisible && <DraftPreview value={selectedDraft.text} />}
-        </>
-      ) : (
-        <p>No drafts yet. Create a new draft to start writing.</p>
-      )}
+      <div className="draft-workspace">
+        {selectedDraft ? (
+          <>
+            <DraftEditor
+              title={selectedDraft.title}
+              value={selectedDraft.text}
+              onTitleChange={handleTitleChange}
+              onChange={handleDraftChange}
+              onClear={() => handleDraftChange('')}
+            />
+            <div className="draft-actions">
+              <button
+                type="button"
+                aria-expanded={isPreviewVisible}
+                onClick={() => setIsPreviewVisible((visible) => !visible)}
+              >
+                {isPreviewVisible ? 'Hide preview' : 'Show preview'}
+              </button>
+            </div>
+            {isPreviewVisible && <DraftPreview value={selectedDraft.text} />}
+          </>
+        ) : (
+          <p>No drafts yet. Create a new draft to start writing.</p>
+        )}
+      </div>
     </main>
   )
 }

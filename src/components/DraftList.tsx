@@ -16,7 +16,7 @@ function DraftList({
   onDelete,
 }: DraftListProps) {
   return (
-    <section aria-label="Saved drafts">
+    <section className="draft-sidebar" aria-label="Saved drafts">
       <button type="button" onClick={onCreate}>
         New draft
       </button>
@@ -34,9 +34,10 @@ function DraftList({
               type="button"
               className="delete-draft"
               aria-label={`Delete draft: ${draft.title || 'Untitled draft'}`}
+              title={`Delete draft: ${draft.title || 'Untitled draft'}`}
               onClick={() => onDelete(draft.id)}
             >
-              Delete
+              <span aria-hidden="true">×</span>
             </button>
           </li>
         ))}
