@@ -31,14 +31,16 @@ Commit: `chore: clean default Vite template`
 - [x] Pass draft text and change handler through props.
 - [x] Implement a controlled textarea.
 
-Verification: build, lint and formatting checks passed. User browser check pending: type, edit and delete text, including multiple lines. Reload resets the text at this step; persistence is planned for Step 5.
+Verification: build, lint and formatting checks passed. User confirmed the controlled editor works. Reload resets the text at this step; persistence is planned for Step 5.
 
 Commit: `feat: implement controlled draft editor`
 
 ## Step 4 — Character counter and clear action
-- [ ] Display the current number of characters derived from draft.length.
-- [ ] Add the Clear draft button and pass its handler through props.
+- [x] Display the current number of characters derived from draft.length.
+- [x] Add the Clear draft button and pass its handler through props.
 - [ ] Verify typing and clearing.
+
+Verification: build, lint and formatting checks passed. User browser verification pending: type text and check the count, then clear and confirm the text is empty and the count is zero.
 
 Commit: `feat: add character counter and clear action`
 
